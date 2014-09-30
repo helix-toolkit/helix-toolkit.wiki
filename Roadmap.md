@@ -1,0 +1,6 @@
+- Documentation
+- Increase code coverage for unit tests
+- Create PCL library for importers, exporters and mesh generation
+- Support SharpDX on WPF 
+- Support SharpDX on WinRT
+- Support Xamarin / OpenGL ES
