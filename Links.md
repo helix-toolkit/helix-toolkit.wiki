@@ -1,4 +1,3 @@
-
 ### Other open source WPF 3D libraries
 - [3DTools](http://3dtools.codeplex.com)
 - [Petzold.Media3D](http://www.charlespetzold.com/3D)
@@ -21,6 +20,7 @@
 
 ### Other links
 - [Kerkythea](http://www.kerkythea.net/joomla/)
+- [POV-Ray](http://www.povray.org/)
 - [gle Tubing and Extrusion](http://linas.org/gle/) [sourceforge](http://sourceforge.net/projects/gle/) (OpenGL)
 - [three.js](http://mrdoob.github.com/three.js/) (Javascript)
 - [babylon.js](http://www.babylonjs.com/) (Javascript)
