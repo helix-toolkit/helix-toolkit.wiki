@@ -2,22 +2,22 @@
 by jrhokie1 on Dec 13, 2012 at 3:08 PM
      
 **Easiest to use 3D toolkit for WPF out there - many useful features!**  
-by oppie on May 21 at 9:57 AM
+by oppie on May 21, 2014 at 9:57 AM
      
 **Super cool and easy to use. Could use better docs though.**  
-by mariodivece on Apr 19 at 2:19 AM
+by mariodivece on Apr 19, 2014 at 2:19 AM
      
 **It is great.**  
-by thebestgin on Mar 24 at 4:52 PM
+by thebestgin on Mar 24, 2014 at 4:52 PM
      
 **Still has a few missing features and bugs but overall an excellent package.**  
-by DavidBrough on Mar 20 at 11:03 PM
+by DavidBrough on Mar 20, 2014 at 11:03 PM
      
 **Great toolkit with all you need to get started with wpf 3D. Thanks =)**  
-by rathalos76 on Feb 13 at 1:10 PM
+by rathalos76 on Feb 13, 2014 at 1:10 PM
      
 **Does everything I need and is easy to use. Has mesh builders for many types of meshes built in. Great tool!**  
-by AnotherBor on Jan 8 at 3:56 AM
+by AnotherBor on Jan 8, 2014 at 3:56 AM
      
 **Awesome project!**  
 by a5r on Sep 12, 2013 at 10:33 PM
