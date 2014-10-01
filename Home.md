@@ -1,9 +1,9 @@
-### Features
-- [WPF](Features-(WPF))
-- [WPF/SharpDX](Features-(WPF-SharpDX))
+### WPF
+- [Features](Features-(WPF))
+- [Getting started](Getting-started-with-WPF-3D)
 
-### Getting started
-- [WPF](Getting-started-with-WPF-3D)
-- [WPF/SharpDX](Getting-started-with-WPF-and-SharpDX)
+### WPF / SharpDX
+- [Features](Features-(WPF-SharpDX))
+- [Getting started](Getting-started-with-WPF-and-SharpDX)
 
 Note: This wiki is open for edits, feel free to improve these pages!
