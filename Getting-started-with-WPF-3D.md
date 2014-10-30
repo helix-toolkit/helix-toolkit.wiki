@@ -2,7 +2,20 @@ intro...
 
 ### Adding references
 
-TODO: how to add NuGet package
+**Using the Package Manager Console**
+To install HelixToolkit.Wpf, run the following command in the [Package Manager Console](http://docs.nuget.org/docs/start-here/using-the-package-manager-console).  
+
+`PM> Install-Package HelixToolkit.Wpf`
+
+**Using the Nuget UI**
+
+To find HelixToolkit in NuGet, follow these steps:  
+	1. Open your project in Visual Studio.  
+	2. Right click on the References folder and select “Manage Nuget Packages...” from the context menu.   
+**Note:** Should that menu item be missing, you need to install the NuGet package manager. Go to http://nuget.org.  
+	3. In the "Manage Nuget Packages" dialog, select "Online" on the right.  
+	4. In the search field, enter “HelixToolkit”.  
+	5. Select the HelixToolkit.Wpf package and press the Install button.   
 
 ### Creating a 3D view
 
