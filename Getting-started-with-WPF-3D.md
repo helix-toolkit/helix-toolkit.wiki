@@ -21,14 +21,14 @@ To find HelixToolkit in NuGet, follow these steps:
 
 The HelixViewport3D is the object that will contain our 3D scene.  This is a WPF control allowing for imperative or declarative coding.  Lets create a HelixViewport3D object using C#.
 
-`    private void Create3DViewPort()
+    `private void Create3DViewPort()
      {
           var hVp3D = new HelixViewport3D();
-     }    
-`
+     }`
+
 Using XAML object creation would look like this.
-`
-    <Window x:Class="GettingStartedDemo.MainWindow" 
+
+    `<Window x:Class="GettingStartedDemo.MainWindow" 
             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
             xmlns:h="http://helix-toolkit.org/wpf"
@@ -37,8 +37,7 @@ Using XAML object creation would look like this.
         <h:HelixViewport3D >
         </h:HelixViewport3D>
   
-    </Window>
-`
+    </Window>`
 This gives us a 3D space in which to setup our scene and work with 3D objects.  
 
 ### Adding lights
