@@ -82,3 +82,39 @@ In XAML...
           <h:DefaultLights/>
           <h:Teapot/>
      </h:HelixViewport3D>
+
+###  Complete Code Listing
+
+    In C#....
+    public partial class MainWindow
+    {
+        public MainWindow()
+        {
+            this.InitializeComponent();
+            Create3DViewPort();
+        }
+
+        private void Create3DViewPort()
+        {
+            var hVp3D = new HelixViewport3D();
+            var lights = new DefaultLights();
+            var teaPot = new Teapot();
+            hVp3D.Children.Add(lights);
+            hVp3D.Children.Add(teaPot);
+            this.AddChild(hVp3D);
+        }
+    }
+
+    In XAML...
+    <Window x:Class="GettingStartedDemo.MainWindow"
+            xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+            xmlns:h="http://helix-toolkit.org/wpf"
+            Title="Getting Started Demo" Height="480" Width="640">
+   
+        <h:HelixViewport3D >
+            <h:DefaultLights/>
+            <h:Teapot/>
+        </h:HelixViewport3D>
+    
+   </Window>
