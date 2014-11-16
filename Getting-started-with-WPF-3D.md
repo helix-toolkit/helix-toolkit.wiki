@@ -21,30 +21,70 @@ To find HelixToolkit in NuGet, follow these steps:
 
 The HelixViewport3D is the object that will contain our 3D scene.  This is a WPF control allowing for imperative or declarative coding.  Lets create a HelixViewport3D object using C#.
 
-`private void Create3DViewPort()
- {
-      var hVp3D = new HelixViewport3D();
- }    
+`    private void Create3DViewPort()
+     {
+          var hVp3D = new HelixViewport3D();
+     }    
 `
 Using XAML object creation would look like this.
 `
-<Window x:Class="GettingStartedDemo.MainWindow" 
-        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:h="http://helix-toolkit.org/wpf"
-        Title="Getting Started Demo" Height="480" Width="640">
+    <Window x:Class="GettingStartedDemo.MainWindow" 
+            xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+            xmlns:h="http://helix-toolkit.org/wpf"
+            Title="Getting Started Demo" Height="480" Width="640">
    
-    <h:HelixViewport3D >
-    </h:HelixViewport3D>
+        <h:HelixViewport3D >
+        </h:HelixViewport3D>
   
-</Window>
+    </Window>
 `
 This gives us a 3D space in which to setup our scene and work with 3D objects.  
 
 ### Adding lights
 
-dont forget this! otherwise nothing will be visible....
+Next we need to add lighting to the HelixViewport3D.  Without lighting, objects in the view-port scene will not be visible.  
+
+In C#...
+
+`    private void Create3DViewPort()
+     {
+          var hVp3D = new HelixViewport3D();
+          var lights = new DefaultLights();
+
+          hVp3D.Children.Add(lights);
+     }    
+`
+
+In XAML...
+ 
+`    <h:HelixViewport3D >
+         <h:DefaultLights/>
+     </h:HelixViewport3D>
+`
 
 ### Adding 3D content
 
-todo: how to add a cube or some other visual3d content
+Now that we have light and a view-port we can add 3D content.  
+
+In C#...
+
+`    private void Create3DViewPort()
+     {
+          var hVp3D = new HelixViewport3D();
+          var lights = new DefaultLights();
+          var teaPot = new Teapot();
+
+          hVp3D.Children.Add(lights);
+          hVp3D.Children.Add(teaPot);
+     }    
+`
+
+In XAML...
+ 
+`    <h:HelixViewport3D >
+         <h:DefaultLights/>
+         <h:Teapot/>
+     </h:HelixViewport3D>
+`
+
