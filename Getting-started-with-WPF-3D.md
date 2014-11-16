@@ -63,7 +63,7 @@ In XAML...
 
 ### Adding 3D content
 
-Now that we have light and a view-port we can add 3D content.  
+Now that we have light and a view-port we can add a 3D object.  Helix Toolkit comes with several 3D objects such as a box, tube, helix, pipe, and of course a teapot.  Let's add the teapot to the view-port.  
 
 In C#...
 
