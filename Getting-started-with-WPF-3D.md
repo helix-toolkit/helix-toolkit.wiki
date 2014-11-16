@@ -86,6 +86,7 @@ In XAML...
 ###  Complete Code Listing
 
 In C#....
+
     public partial class MainWindow
     {
         public MainWindow()
@@ -106,6 +107,7 @@ In C#....
     }
 
 In XAML...
+
     <Window x:Class="GettingStartedDemo.MainWindow"
             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
