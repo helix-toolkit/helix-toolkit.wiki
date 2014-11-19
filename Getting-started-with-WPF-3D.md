@@ -121,5 +121,7 @@ In XAML...
     
    </Window>
 
+![Teapot in 3D Viewport](https://github.com/helix-toolkit/helix-toolkit/blob/master/Images/TeapotIn3Dviewport.png)
+
 ###  Diving Deeper
 The above example just scratches the surface of working with the Helix Toolkit.  For a complete set of code examples, download the [source code](https://github.com/helix-toolkit/helix-toolkit) and open the ExampleBrowser project.
