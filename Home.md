@@ -1,6 +1,7 @@
 ### WPF
 - [Features](Features-(WPF))
 - [Getting started](Getting-started-with-WPF-3D)
+- [Showcases](Showcases-WPF)
 
 ### WPF / SharpDX
 - [Features](Features-(WPF-SharpDX))
