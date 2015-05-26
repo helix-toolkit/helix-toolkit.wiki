@@ -1,4 +1,4 @@
-Applications using Helix Toolkit 
+Applications using Helix Toolkit. Feel free to add more information here!
 
 # FEX
 
