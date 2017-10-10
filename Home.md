@@ -8,4 +8,16 @@
 - [Getting started](Getting-started-with-WPF-and-SharpDX)
 - [Showcases](Showcases-(WPF-SharpDX))
 
+### Process
+- [How to contribute](How-to-contribute)
+- [Release process](Release-process)
+
+### Roadmap
+- [Roadmap](Roadmap)
+
+### Links
+- [Links](Links)
+- [Reviews](Reviews)
+
 Note: This wiki is open for edits, feel free to improve these pages!
+
