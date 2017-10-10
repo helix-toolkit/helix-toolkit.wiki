@@ -1,10 +1,8 @@
-work in progress....
-
-* check that all issues on release page are solved
-* check that change log is up to date
-* check that all examples are working (if not, an issue should be created)
-* check both WPF and SharpDX
-* create release branch (gitflow)
-* test that packages are working (create a simple project, install packages)
-* tag and merge to master (gitflow)
-* push stable packages to nuget.org (use .nupkg artifacts from appveyor)
+- [ ] check that all issues on the release page are solved
+- [ ] check that the change log is updated
+- [ ] check that all examples are working (or issue exists in the backlog)
+- [ ] check both WPF and SharpDX
+- [ ] create a release branch (gitflow, e.g. release/1.0.0)
+- [ ] test that packages are working (create a simple project, install packages)
+- [ ] tag (e.g. v1.0.0) and merge to master (gitflow)
+- [ ] push stable packages to nuget.org (use .nupkg artifacts from appveyor)
