@@ -2,7 +2,7 @@
 - [ ] check that the change log is updated
 - [ ] check that all examples are working (or issue exists in the backlog)
 - [ ] check both WPF and SharpDX
-- [ ] create a release branch (gitflow, e.g. release/1.0.0)
+- [ ] create a release branch (gitflow, e.g. `release/1.0.0`)
 - [ ] test that packages are working (create a simple project, install packages)
-- [ ] tag (e.g. v1.0.0) and merge to master (gitflow)
-- [ ] push stable packages to nuget.org (use .nupkg artifacts from appveyor)
+- [ ] tag the release commit (e.g. `v1.0.0`) and merge to master (gitflow)
+- [ ] push the stable packages to nuget.org (use .nupkg artifacts from appveyor)
