@@ -1,9 +1,9 @@
 - [ ] check that all issues on the release page are solved
 - [ ] check that the change log is updated
-- [ ] check that all examples are working (or issue exists in the backlog)
-- [ ] check both WPF and SharpDX
+- [ ] check that all examples (both WPF and SharpDX) are working (or issue exists in the backlog)
 - [ ] use [gitflow](https://jeffkreeftmeijer.com/git-flow/) branching model
 - [ ] create a release branch (e.g. `release/1.0.0`)
-- [ ] test that packages are working (create a simple project, install packages)
 - [ ] tag the release commit (e.g. `v1.0.0`) and merge to master
+- [ ] download the .nupkg artifacts from the [appveyor build](https://ci.appveyor.com/project/objorke/helix-toolkit)
+- [ ] test that the packages are working (create a simple project, install the packages from a local folder)
 - [ ] push the stable packages to nuget.org (use .nupkg artifacts from appveyor)
