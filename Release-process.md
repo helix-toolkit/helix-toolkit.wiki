@@ -3,8 +3,10 @@
 - [ ] check that all examples (both WPF and SharpDX) are working (or issue exists in the backlog)
 - [ ] use [gitflow](https://jeffkreeftmeijer.com/git-flow/) branching model
 - [ ] create a release branch (e.g. `release/1.0.0`)
-- [ ] tag the release commit (e.g. `v1.0.0`) and merge to master
 - [ ] download the .nupkg artifacts from the [appveyor build](https://ci.appveyor.com/project/objorke/helix-toolkit)
 - [ ] test that the packages are working (create a simple project, install the packages from a local folder)
+- [ ] create a PR from the release branch (e.g. `release/1.0.0`) to `master`, approve the PR
+- [ ] tag the merge commit on `master` (e.g. `v1.0.0`)
+- [ ] create a PR from `master` to `develop`, approve the PR
 - [ ] push the stable packages to nuget.org (use .nupkg artifacts from appveyor)
 - [ ] create a [post](https://github.com/helix-toolkit/helix-toolkit.github.io/tree/master/_posts) on the github.io page
