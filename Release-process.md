@@ -7,3 +7,4 @@
 - [ ] download the .nupkg artifacts from the [appveyor build](https://ci.appveyor.com/project/objorke/helix-toolkit)
 - [ ] test that the packages are working (create a simple project, install the packages from a local folder)
 - [ ] push the stable packages to nuget.org (use .nupkg artifacts from appveyor)
+- [ ] create a [post](https://github.com/helix-toolkit/helix-toolkit.github.io/tree/master/_posts) on the github.io page
