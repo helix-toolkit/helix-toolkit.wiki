@@ -7,6 +7,7 @@
 - [ ] test that the packages are working (create a simple project, install the packages from a local folder)
 - [ ] create a PR from the release branch (e.g. `release/1.0.0`) to `master`, approve the PR
 - [ ] tag the merge commit on `master` (e.g. `v1.0.0`)
+- [ ] update the [tag/release description](https://github.com/helix-toolkit/helix-toolkit/releases/)
 - [ ] create a PR from `master` to `develop`, approve the PR
 - [ ] push the stable packages to nuget.org (use .nupkg artifacts from appveyor)
 - [ ] create a [post](https://github.com/helix-toolkit/helix-toolkit.github.io/tree/master/_posts) on the github.io page
