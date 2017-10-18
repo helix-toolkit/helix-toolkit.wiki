@@ -2,5 +2,6 @@
 - Increase code coverage for unit tests
 - Create PCL library for importers, exporters and mesh generation
 - Support SharpDX on WPF 
+- Support SharpDX Direct2D on WPF using swapchain rendering. Provide common on-screen controls.
 - Support SharpDX on WinRT
 - Support Xamarin / OpenGL ES
