@@ -119,7 +119,7 @@ In XAML...
             <h:Teapot/>
         </h:HelixViewport3D>
     
-   </Window>
+    </Window>
 
 ![Teapot in 3D Viewport](https://github.com/helix-toolkit/helix-toolkit/blob/master/Images/TeapotIn3Dviewport.png)
 
