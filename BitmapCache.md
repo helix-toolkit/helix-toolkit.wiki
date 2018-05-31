@@ -1,1 +1,0 @@
-Overlay controls over viewport will be redrawn by WPF rendering engine if underlying viewport re-rendered. Re-render WPF controls especially for complex controls are expensive. 
