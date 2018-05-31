@@ -19,8 +19,7 @@
 - [Performance Optimization on HelixToolkit.SharpDX version](Tips-on-performance-optimization-(WPF.SharpDX-and-UWP))
 
 ### Links
-- [Links](Links)
-- [Reviews](Reviews)
+- [Plotting a Real-time 3D Toolpath with Helix Toolkit](https://www.codeproject.com/Articles/1246255/Plotting-a-Real-time-D-Toolpath-with-Helix-Toolkit)
 
 Note: This wiki is open for edits, feel free to improve these pages!
 
