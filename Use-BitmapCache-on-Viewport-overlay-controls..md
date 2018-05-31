@@ -13,3 +13,5 @@ To show the performance impact, we can modify the [LightingDemo](https://github.
 My machine is getting around 5fps improvement on using bitmap cache.
 
 Note: Do not over use the BitmapCache. BitmapCache must be carefully placed on certain level of the visual tree, otherwise may have negative impact on performance. Use TimeLine profiling from Visual Studio is a convenient way to profile the WPF rendering performance.
+
+More information about the [BitmapCache](https://docs.microsoft.com/en-us/dotnet/framework/wpf/graphics-multimedia/how-to-improve-rendering-performance-by-caching-an-element), please look up the Microsoft documentation.
