@@ -15,6 +15,9 @@
 ### Roadmap
 - [Roadmap](Roadmap)
 
+### Tips
+- [Performance Optimization on HelixToolkit.SharpDX version](Tips-on-performance-optimization-(WPF.SharpDX-and-UWP))
+
 ### Links
 - [Links](Links)
 - [Reviews](Reviews)
