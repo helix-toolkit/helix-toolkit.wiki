@@ -9,3 +9,4 @@ To use RenderDoc, following settings must be set on Viewport3DX.
 EnableSwapChainRendering = true;
 EnableD2DRendering = false;
 ```
+### 4. [Speed up hit test performance](Speed-up-hit-test)
