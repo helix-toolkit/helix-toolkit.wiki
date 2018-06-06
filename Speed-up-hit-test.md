@@ -8,5 +8,5 @@ Each geometry model can create its own static octree with function `Geometry3D.U
 
 Viewport3DX contains a property `AutoUpdateOctree`, once set to true, the render host will spin off a task during rendering and try to call `UpdateOctree` in each model if the octree needs to be updated. However, I personally still prefer using previous approach to manually control the model creation and octree update.
 
-### 3. Use manual hit test control
+### 3. Use manual hit test
 Viewport3DX is doing hit test for each mouse click(both left/right mouse click). To manually control when to do and which button to do hit test, set `Viewport3DX.EnableMouseButtonHitTest = false`. This will disable Viewport automatic hit test. And user can use `Viewport3DX.FindHits` with mouse events to implement manual hit test. To get the screen point for viewport, use `MouseEventArgs.GetPosition(Viewport3DX)`.
