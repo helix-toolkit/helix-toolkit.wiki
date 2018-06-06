@@ -6,6 +6,7 @@
 ### WPF / SharpDX
 - [Features](Features-(WPF-SharpDX))
 - [Getting started](Getting-started-with-WPF-and-SharpDX)
+- [SharpDX Version Resource Management Info](SharpDX-Version-Resource-Management-and-Custom-RenderCore)
 - [Showcases](Showcases-(WPF-SharpDX))
 
 ### Process
