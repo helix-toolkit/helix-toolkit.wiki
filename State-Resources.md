@@ -7,3 +7,5 @@ Texture resources are managed the same as states. User can use `EffectsManager.T
 For both state proxies and texture proxy, user must manually call dispose if the proxy object is no longer used in custom render core. However, if user is using `DisposeObject.Collect(StateProxy)` during state registration in custom render core, the dispose can be called automatically inside render core `Detach`. 
 
 To avoid calling dispose multiple times on same object(this causes incorrect reference count), it is recommended to use `RemoveAndDispose(ref proxyObject)` if the proxy needs to be replaced. And also override the `OnDetach` function and to set all proxy objects to null.
+
+For more details, please refer to the render core implementation under [RenderCore](https://github.com/helix-toolkit/helix-toolkit/tree/develop/Source/HelixToolkit.SharpDX.Shared/Core).
