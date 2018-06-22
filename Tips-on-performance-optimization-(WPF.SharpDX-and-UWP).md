@@ -10,3 +10,4 @@ EnableSwapChainRendering = true;
 EnableD2DRendering = false;
 ```
 ### 4. [Speed up hit test performance](Speed-up-hit-test)
+### 5. Use 'EnableSwapChainRendering = true' for best performance if there is no WPF overlapping controls over viewport.
