@@ -3,10 +3,13 @@
 - [Getting started](Getting-started-with-WPF-3D)
 - [Showcases](Showcases-(WPF))
 
-### WPF / SharpDX
+### WPF.SharpDX / UWP
 - [Features](Features-(WPF-SharpDX))
 - [Getting started](Getting-started-with-WPF-and-SharpDX)
 - [Resource Management for RenderCore](SharpDX-Version-Resource-Management-and-Custom-RenderCore)
+- [Performance Optimization on HelixToolkit.SharpDX version](Tips-on-performance-optimization-(WPF.SharpDX-and-UWP))
+- [Manual Control Rotation Point](Manual-Control-Rotation-Point)
+- [Implement always hit manipulator](Implement-always-hit-manipulator)
 - [Showcases](Showcases-(WPF-SharpDX))
 
 ### Process
@@ -16,10 +19,6 @@
 ### Roadmap
 - [Roadmap](Roadmap)
 
-### Tips
-- [Performance Optimization on HelixToolkit.SharpDX version](Tips-on-performance-optimization-(WPF.SharpDX-and-UWP))
-- [Manual Control Rotation Point](Manual-Control-Rotation-Point)
-- [Implement always hit manipulator](Implement-always-hit-manipulator)
 ### Links
 - [Plotting a Real-time 3D Toolpath with Helix Toolkit](https://www.codeproject.com/Articles/1246255/Plotting-a-Real-time-D-Toolpath-with-Helix-Toolkit)
 
