@@ -7,7 +7,7 @@
 - [Features](Features-(WPF-SharpDX))
 - [Getting started](Getting-started-with-WPF-and-SharpDX)
 - [Resource Management for RenderCore](SharpDX-Version-Resource-Management-and-Custom-RenderCore)
-- [Performance Optimization on HelixToolkit.SharpDX version](Tips-on-performance-optimization-(WPF.SharpDX-and-UWP))
+- [Performance Optimization](Tips-on-performance-optimization-(WPF.SharpDX-and-UWP))
 - [Manual Control Rotation Point](Manual-Control-Rotation-Point)
 - [Implement always hit manipulator](Implement-always-hit-manipulator)
 - [Showcases](Showcases-(WPF-SharpDX))
