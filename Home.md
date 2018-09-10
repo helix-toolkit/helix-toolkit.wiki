@@ -10,6 +10,7 @@
 - [Performance Optimization](Tips-on-performance-optimization-(WPF.SharpDX-and-UWP))
 - [Manual Control Rotation Point](Manual-Control-Rotation-Point)
 - [Implement always hit manipulator](Implement-always-hit-manipulator)
+- [Physics Based Rendering (PBR) Material](Physics-Based-Rendering)
 - [Showcases](Showcases-(WPF-SharpDX))
 
 ### Process
