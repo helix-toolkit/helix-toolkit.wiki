@@ -1,4 +1,4 @@
-`BillboardText3D` uses a font texture and font character map to draw texts. 
+`BillboardText3D` uses default Arial font texture and font character map to draw texts. 
 
 To customize the fonts, [BitmapFont](http://www.angelcode.com/products/bmfont/) from AngelCode is used to create and export font texture and font map. And [Cyotek.Drawing.BitmapFont](https://github.com/cyotek/Cyotek.Drawing.BitmapFont) package is used to load font map.
 
