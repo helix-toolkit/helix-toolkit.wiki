@@ -6,17 +6,25 @@ Each billboard geometry3D require a texture and a list of texture coordinates fo
 
 More info on how to generate and use custom character texture can be found on [Custom Bitmap Font for BillboardText3D](Custom-Bitmap-Font).
 
+***
+
 2. [BillboardSingleText3D](https://github.com/helix-toolkit/helix-toolkit/blob/develop/Source/HelixToolkit.SharpDX.Shared/Model/Geometry/BillboardSingleText3D.cs)
 
 `BillboardSingleText3D` creates text texture on the fly by using `Direct2D`. Each time user set a new `TextInfo`, the texture is rebuilt automatically. `BillboardSingleText3D` only supports single `TextInfo`, but it has much more flexibility on creating different font styles and text languages. And it also creates much higher quality text texture based on text size.
+
+***
 
 3. [BillboardSingleImage3D](https://github.com/helix-toolkit/helix-toolkit/blob/develop/Source/HelixToolkit.SharpDX.Shared/Model/Geometry/BillboardSingleImage3D.cs)
 
 `BillboardSingleImage3D` is used to render a single image texture.
 
+***
+
 4. [BillboardImage3D](https://github.com/helix-toolkit/helix-toolkit/blob/develop/Source/HelixToolkit.SharpDX.Shared/Model/Geometry/BillboardImage3D.cs)
 
 `BillboardImage3D` is used to render sub images/sprites from a merged single large texture. User defines each sub image texture coordinates by `ImageInfo` and adds them into `BillboardImage3D.ImageInfos`.
+
+***
 
 5. #### `TextInfoExt` and text batching.
 
