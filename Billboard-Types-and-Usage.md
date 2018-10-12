@@ -18,7 +18,7 @@ More info on how to generate and use custom character texture can be found on [C
 
 `BillboardImage3D` is used to render sub images/sprites from a merged single large texture. User defines each sub image texture coordinates by `ImageInfo` and adds them into `BillboardImage3D.ImageInfos`.
 
-5. `TextInfoExt` and text batching.
+5. #### `TextInfoExt` and text batching.
 
 Due to drawbacks on `BillboardSingleText3D` and `BillboardText3D`. A [Image Packer](https://github.com/helix-toolkit/helix-toolkit/tree/develop/Source/HelixToolkit.SharpDX.Shared/Utilities/ImagePacker) and `TextInfoExt` has been integrated into HelixToolkit v2.5.0.
 
