@@ -30,7 +30,7 @@ More info on how to generate and use custom character texture can be found on [C
 
 Due to drawbacks on `BillboardSingleText3D` and `BillboardText3D`. A [Image Packer](https://github.com/helix-toolkit/helix-toolkit/tree/develop/Source/HelixToolkit.SharpDX.Shared/Utilities/ImagePacker) and `TextInfoExt` has been integrated into HelixToolkit v2.5.0.
 
-`Image Packer` is used to merge a set of small textures into a single big texture. We can create a set of `TextinfoExt` with different text strings with variety of font styles and text languages. Then `Image Packer` processes a set of `TextInfoExt` and generate a merged texture. This merged texture contains all sub textures required to render this set of `TextInfoExt`s. Finally, `ToBillboardImage3D` extension method is used to create a `BillboardImage3D` with corresponding texture and image infos.
+`Image Packer` is used to merge a set of small textures into a single big texture. We can create a set of `TextinfoExt` with variety of font styles and text languages. Then `Image Packer` processes a set of `TextInfoExt` and generate a merged texture. This merged texture contains all sub textures required to render this set of `TextInfoExt`s. Finally, `ToBillboardImage3D` extension method is used to create a `BillboardImage3D` with corresponding texture and image infos.
 
 All billboard examples can be found in [BillboardDemo](https://github.com/helix-toolkit/helix-toolkit/tree/develop/Source/Examples/WPF.SharpDX/BillboardDemo);
 
