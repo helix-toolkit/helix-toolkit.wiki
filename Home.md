@@ -11,7 +11,7 @@
 - [Manual Control Rotation Point](Manual-Control-Rotation-Point)
 - [Implement always hit manipulator](Implement-always-hit-manipulator)
 - [Physics Based Rendering (PBR) Material](Physics-Based-Rendering)
-- [Custom Bitmap Font for BillboardText3D](Custom-Bitmap-Font)
+- [Billboard Related](Billboard)
 - [Showcases](Showcases-(WPF-SharpDX))
 
 ### Process
