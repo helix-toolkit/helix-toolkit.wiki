@@ -1,4 +1,4 @@
-`EffectsManager` contains and handles all shared DirectX resources used by viewports. User must follow rules below to avoid memory leak and unnecessary resource duplication.
+`EffectsManager` contains and handles all shared DirectX resources such as mesh buffers and textures. User must follow rules below to avoid memory leak and unnecessary resource duplication.
 
 ### 1. Use EffectsManager per UI thread.
 If your application uses multiple UI thread, make sure to create one `EffectsManager` per each UI thread. Do not share `EffectsManager` between different threads.
