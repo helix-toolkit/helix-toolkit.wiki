@@ -6,7 +6,7 @@
 ### WPF.SharpDX / UWP
 - [Features](Features-(WPF-SharpDX))
 - [Getting started](Getting-started-with-WPF-and-SharpDX)
-- [Property using EffectsManager](EffectsManager-Usage)
+- [Properly using EffectsManager](EffectsManager-Usage)
 - [Resource Management for RenderCore](SharpDX-Version-Resource-Management-and-Custom-RenderCore)
 - [Performance Optimization](Tips-on-performance-optimization-(WPF.SharpDX-and-UWP))
 - [Manual Control Rotation Point](Manual-Control-Rotation-Point)
