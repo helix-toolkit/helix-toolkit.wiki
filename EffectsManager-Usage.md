@@ -4,7 +4,7 @@
 If your application uses multiple UI thread, make sure to create one `EffectsManager` per each UI thread. Do not share `EffectsManager` between different threads.
 
 ### 2. Share EffectsManager
-If your application contains multiple viewports or open/close viewports repeatly, create only one `EffectsManager` and reuse/share between all viewports to avoid resource duplication and unnecessary resource initialization cost.
+If your application contains multiple viewports or open/close viewports repeatly, create only one `EffectsManager` and reuse/share between all viewports to avoid resource duplication and unnecessary resource initialization cost. Make sure to follow the rule No.1 above.
 
 ### 3. Properly dispose EffectsManager after usage
 Please call `EffectsManager.Dispose()` to release all resources if the `EffectsManager` is no longer needed. If failed to dispose the `EffectsManager`, it causes memory leak. 
