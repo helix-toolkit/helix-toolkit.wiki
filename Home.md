@@ -6,6 +6,7 @@
 ### WPF.SharpDX / UWP
 - [Features](Features-(WPF-SharpDX))
 - [Getting started](Getting-started-with-WPF-and-SharpDX)
+- [WPF vs WPF.SharpDX](WPFvsWPFSharpDX)
 - [Properly using EffectsManager](EffectsManager-Usage)
 - [Resource Management for RenderCore](SharpDX-Version-Resource-Management-and-Custom-RenderCore)
 - [Performance Optimization](Tips-on-performance-optimization-(WPF.SharpDX-and-UWP))
