@@ -14,7 +14,7 @@
 - [Implement always hit manipulator](Implement-always-hit-manipulator)
 - [Physics Based Rendering (PBR) Material](Physics-Based-Rendering)
 - [Billboard Related](Billboard)
-- [Use Cross Platform SceneNode in WPF/UWP](Use-Cross-Platform-SceneNode)
+- [Use Cross Platform SceneNode in WPF/UWP](Use-Cross-Platform-SceneNode-In-WPF.SharpDX/UWP)
 - [Showcases](Showcases-(WPF-SharpDX))
 
 ### Process
