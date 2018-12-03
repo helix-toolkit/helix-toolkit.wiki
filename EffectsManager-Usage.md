@@ -10,3 +10,6 @@ If your application contains multiple viewports or open/close viewports repeatly
 Please call `EffectsManager.Dispose()` to release all resources if the `EffectsManager` is no longer needed. If failed to dispose the `EffectsManager`, it causes memory leak. 
 
 Care must be taken if your application opens separate window which contains separate EffectsManager. `Window.Closed` event can be used to dispose the `EffectsManager` when window is closed. Otherwise may causes severe memory leak if window is opened and closed repeatedly.
+
+### 4. It is prefer to have only one EffectsManager per UI thread.
+EffectsManager can be shared between multiple Viewports. Prefer to use only one EffectsManager per UI thread to reduce resource duplication.
