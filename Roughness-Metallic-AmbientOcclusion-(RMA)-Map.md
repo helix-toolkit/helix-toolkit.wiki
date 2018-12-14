@@ -7,8 +7,8 @@ To merge separated Roughness/Metallic/AmbientOcclusion maps into single RMA map,
 
 PBR material has separate MetallicFactor/RoughnessFactor/AmbientOcclusionFactor properties. When using RMA map, actual factors per pixel are calculated as following:
 ```
-Actual Metallic Factor = max(MetallicFactor, Metallic from RMA map)
-Actual Roughness Factor = max(RoughnessFactor, Roughness from RMA map)
-Actual AmbientOcclusion Factor = min(AmbientOcclusionFactor, AmbientOcclusion from RMA map)
+Actual Metallic Factor = MetallicFactor * Metallic from RMA map B channel
+Actual Roughness Factor = RoughnessFactor * Roughness from RMA map G channel
+Actual AmbientOcclusion Factor = AmbientOcclusionFactor * AmbientOcclusion from RMA map R channel
 ```
 For example, if you only needs Ambient Occlusion Map, set Metallic and Roughness channels to 0. This setting will allow to use the Metallic and Roughness in Material properties instead of the RMA map.
