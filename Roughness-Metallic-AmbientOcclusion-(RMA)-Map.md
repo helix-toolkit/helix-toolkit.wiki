@@ -1,4 +1,4 @@
-Roughness/Metallic/AmbientOcclusion (RMA) Map specifies each factors in RGB channel.
+Roughness/Metallic/AmbientOcclusion (RMA) Map specifies each factors in RGB channel. (glTF2 standard)
 R Channel: AmbientOcclusion
 G Channel: Roughness
 B Channel: Metallic
