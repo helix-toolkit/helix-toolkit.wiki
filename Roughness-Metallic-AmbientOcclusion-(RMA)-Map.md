@@ -1,7 +1,8 @@
 Roughness/Metallic/AmbientOcclusion (RMA) Map specifies each factors in RGB channel. (glTF2 standard)
-R Channel: AmbientOcclusion
-G Channel: Roughness
-B Channel: Metallic
+
+* R Channel: AmbientOcclusion
+* G Channel: Roughness
+* B Channel: Metallic
 
 To merge separated Roughness/Metallic/AmbientOcclusion maps into single RMA map, please refer to this [Tutorial](http://gimpchat.com/viewtopic.php?f=8&t=12345) using GIMP.
 
