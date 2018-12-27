@@ -3,3 +3,9 @@ HelixToolkit SharpDX SceneNodes are implemented under cross platform compatibili
 If you prefer code behind instead of using WPF/UWP MVVM model or XAML, you can directly using the scene node with `SceneNodeGroupModel3D`. 
 
 Scene nodes provide less memory foot print and better property update performance since they don't need to go through the WPF/UWP dependency property layer, and also easier to reconstruct the scene with scene nodes.
+
+### Choose between `Element3D` and `SceneNode`
+* If your scene is dynamic or part of the scene is dynamic, use `SceneNode` on dynamic part and `Element3D` on static part.
+* Assimp Importer/Exporter currently only support `SceneNodes`. 
+* `SceneNode` provides a Tag property, this property can be used to hold custom ViewModel and your can use any ViewModel you like to manipulate the `SceneNode` properties you like it to be.
+* `SceneNode` itself does not implement `INotifyPropertyChanged`. `SceneNode.Items` is `ReadonlyObservableCollection`, it can be used to bind to `TreeView`. See [FileLoaderDemo](https://github.com/helix-toolkit/helix-toolkit/tree/develop/Source/Examples/WPF.SharpDX/FileLoadDemo) for details.
