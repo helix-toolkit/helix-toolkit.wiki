@@ -11,3 +11,4 @@ If you prefer code behind instead of using WPF/UWP MVVM model or XAML, you can d
 * Assimp Importer/Exporter currently only support `SceneNodes`. 
 * `SceneNode` provides a Tag property, this property can be used to hold custom ViewModel and your can use any ViewModel you like to manipulate the `SceneNode` properties you like it to be.
 * `SceneNode` itself does not implement `INotifyPropertyChanged`. `SceneNode.Items` is `ReadonlyObservableCollection`, it can be used to bind to `TreeView`. See [FileLoaderDemo](https://github.com/helix-toolkit/helix-toolkit/tree/develop/Source/Examples/WPF.SharpDX/FileLoadDemo) for details.
+* `SceneNode` is exactly the same under WPF.SharpDX/UWP/Core. If your project needs to be run under multiple platform, use `SceneNode` is the only option.
