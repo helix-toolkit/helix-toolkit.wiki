@@ -15,6 +15,7 @@
 * [Nvidia GPU Gems](https://developer.nvidia.com/gpugems/GPUGems/gpugems_pref01.html)
 * [Skeleton Mesh](https://cseweb.ucsd.edu/classes/sp16/cse169-a/readings/2-Skeleton.html)
 * [Filament PBR etc.](https://google.github.io/filament/Filament.md.html)
+* [Rendering Resources](http://www.realtimerendering.com/#rendpipe)
 
 ### Shadow Map
 * [Shadow Mapping](http://www.opengl-tutorial.org/intermediate-tutorials/tutorial-16-shadow-mapping/#poisson-sampling)
