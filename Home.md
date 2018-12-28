@@ -16,6 +16,7 @@
 - [Billboard Related](Billboard)
 - [Use Cross Platform SceneNode under WPF.SharpDX/UWP](Use-Cross-Platform-SceneNode-under-WPF.SharpDX-or-UWP)
 - [Showcases](Showcases-(WPF-SharpDX))
+- [External References](External-References)
 
 ### Process
 - [How to contribute](How-to-contribute)
