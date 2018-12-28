@@ -31,5 +31,12 @@
 ### SSAO
 * [SSAO Tutorial](http://john-chapman-graphics.blogspot.com/2013/01/ssao-tutorial.html)
 
+### FXAA
+* [Nvidia FXAA Documents](https://docs.nvidia.com/gameworks/content/gameworkslibrary/graphicssamples/opengl_samples/fxaa.htm)
+
 ### Performance
 * [BatchBatchBatch](https://www.nvidia.com/docs/IO/8228/BatchBatchBatch.pdf)
+
+## Others
+* [Gaussian-kernel-calculator](http://dev.theomader.com/gaussian-kernel-calculator/)
+* [Octree](https://www.gamedev.net/articles/programming/general-and-gameplay-programming/introduction-to-octrees-r3529)
