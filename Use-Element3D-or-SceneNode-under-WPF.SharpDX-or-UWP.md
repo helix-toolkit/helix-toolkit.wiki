@@ -1,6 +1,6 @@
 HelixToolkit SharpDX `SceneNodes` are implemented under cross platform compatibility. `SceneNodes` are under namespace `HelixToolkit.WPF.SharpDX.Model.Scene` or `HelixToolkit.UWP.Model.Scene`.
 
-`Element3D` is implemented as a `DependencyObject` wrapper on top of `SceneNode`, so it can be used for XAML binding. It comes with the cost of the `DependencyProperty` layer on memory and performance (Only on property updates, not rendering).
+`Element3D` is implemented as a `DependencyObject` wrapper on top of `SceneNode`, so it can be used for XAML binding. It comes with the cost of the `DependencyProperty` layer on memory and performance (Only on property updates, not rendering). To get the underlying `SceneNode` from `Element3D`, uses property `Element3D.SceneNode`.
 
 If you prefer code behind instead of using WPF/UWP MVVM model or XAML, you can directly using the `SceneNode` with `SceneNodeGroupModel3D`. 
 
