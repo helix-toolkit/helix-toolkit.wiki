@@ -21,3 +21,8 @@ WPF SharpDX version is implemented based on DirectX 11. It uses similar concept 
 * FXAA
 * Mesh Outline
 * Mesh XRay
+
+![Material](https://github.com/helix-toolkit/helix-toolkit.github.io/blob/master/public/images/demos/sharpDX/MaterialDemo.PNG)
+![ModelLoader](https://github.com/helix-toolkit/helix-toolkit.github.io/blob/master/public/images/demos/sharpDX/PBRHelmet.PNG)
+![PostEffects](https://github.com/helix-toolkit/helix-toolkit.github.io/blob/master/public/images/demos/sharpDX/PostEffects.PNG)
+![BoneSkinning](https://github.com/helix-toolkit/helix-toolkit.github.io/blob/master/public/images/demos/sharpDX/SkeletonAnimation.PNG)
