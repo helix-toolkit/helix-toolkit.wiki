@@ -3,7 +3,7 @@
 - [Getting started](Getting-started-with-WPF-3D)
 - [Showcases](Showcases-(WPF))
 
-### WPF.SharpDX / UWP
+### WPF.SharpDX / UWP / Core
 - [Features](Features-(WPF-SharpDX))
 - [Getting started](Getting-started-with-WPF-and-SharpDX)
 - [WPF vs WPF.SharpDX](WPF-vs-WPF.SharpDX)
