@@ -1,4 +1,6 @@
-WPF SharpDX version is implemented based on DirectX 11. It uses similar concept from WPF native 3D rendering, with fully XAML compatible Scene Graphs. 
+WPF SharpDX/UWP versions are implemented based on DirectX 11. It uses similar concept from WPF native 3D rendering, with fully XAML compatible Scene Graphs and custom forward renderer. 
+
+Core version is the back bone implementation of the SharpDX versions. User needs to provide custom render loop and mouse keyboard events.
 
 ### Meshes and Renderings
 * Mesh, Point, Line, Basic Particle, Billboards, Volume
