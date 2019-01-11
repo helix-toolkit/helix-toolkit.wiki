@@ -18,6 +18,9 @@
 - [Showcases](Showcases-(WPF-SharpDX))
 - [External References](External-References)
 
+### Assimp Importer/Exporter
+- [Basics](Assimp-Basics)
+
 ### Process
 - [How to contribute](How-to-contribute)
 - [Release process](Release-process)
