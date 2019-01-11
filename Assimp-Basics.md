@@ -4,6 +4,8 @@ Importer/Exporter currently supports `SceneNode` based scene graph, includes `Me
 
 Supported Materials include BlinnPhong(Flat), PBR, VertexColor.
 
+Animation import supports Node based Key Frame animation and Node based Bone Skinned animation.
+
 ### Transform Matrix
 Most of the modeling tools are exported transform matrix as Column Major, Assimp Importer assumes the import Matrix is Column Major by default and automatically transpose to Row Major during import for Helixtoolkit to use. Same as for Exporter, Row Major Matrix from Helixtoolkit will be automatically transpose to Column Major during exporting.
 
