@@ -1,0 +1,1 @@
+Assimp importer/exporter is based on Assimp.Net. 
