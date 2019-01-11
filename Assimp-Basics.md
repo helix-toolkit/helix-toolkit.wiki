@@ -1,4 +1,4 @@
-Assimp importer/exporter is based on Assimp.Net. 
+Assimp importer/exporter is based on Assimp.Net. Currently only supports Helixtoolkit SharpDX based implementation.
 
 Importer/Exporter currently supports `SceneNode` based scene graph, includes `MeshNode`, `PointNode`, `LineNode`, `BoneSkinMeshNode` and `GroupNode`. 
 
