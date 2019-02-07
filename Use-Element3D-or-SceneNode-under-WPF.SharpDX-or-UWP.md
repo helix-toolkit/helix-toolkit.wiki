@@ -12,3 +12,21 @@ If you prefer code behind instead of using WPF/UWP MVVM model or XAML, you can d
 * `SceneNode` provides a Tag property, this property can be used to hold custom `ViewModel` and developer can use custom `ViewModel` to manipulate the `SceneNode` properties.
 * `SceneNode` itself does not implement `INotifyPropertyChanged`. `SceneNode.Items` is `ReadonlyObservableCollection`, it can be used to bind to `TreeView`. See [FileLoaderDemo](https://github.com/helix-toolkit/helix-toolkit/tree/develop/Source/Examples/WPF.SharpDX/FileLoadDemo) for details.
 * `SceneNode` is exactly the same under WPF.SharpDX/UWP/Core. If your project needs to be run under multiple platform, use `SceneNode` is the only option.
+
+### `Element3D` and `SceneNode` Basic Mappings
+`GroupModel3D` -> `GroupNode`
+
+`MeshGeometryModel3D` -> `MeshNode` + `xxxMaterialCore`
+
+`LineGeometryModel3D` -> `LineNode` + `LineMaterialCore`
+
+`PointGeometryModel3D` -> `PointNode` + `PointMaterialCore`
+
+etc.
+
+### Material Mappings
+`PhongMaterial` -> `PhongMaterialCore`
+
+`PBRMaterial` -> `PBRMaterialCore`
+
+etc.
