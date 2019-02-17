@@ -14,3 +14,8 @@ If you know your model contains Row Major Matrix, make sure to set
 
 Similarly, if you want to export model with Row Major Matrix, you need to set 
 `Exporter.Configuration.ToSourceMatrixColumnMajor = false`.
+
+### Demos
+Currently there are two demos are available. 
+1. [CoreDemo](https://github.com/helix-toolkit/helix-toolkit/tree/develop/Source/Examples/SharpDX.Core/CoreTest) for SharpDX.Core.
+2. [FileLoadDemo](https://github.com/helix-toolkit/helix-toolkit/tree/develop/Source/Examples/WPF.SharpDX/FileLoadDemo) for WPF.SharpDX.
