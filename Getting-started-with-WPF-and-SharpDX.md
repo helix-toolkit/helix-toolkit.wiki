@@ -1,5 +1,5 @@
 ## Project Solution
-Main solution file: HelixToolkit.SharpDX.sln.
+Main solution file: `HelixToolkit.SharpDX.sln`.
 
 ## Project Build
 
