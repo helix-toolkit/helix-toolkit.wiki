@@ -33,7 +33,7 @@ using HelixToolkit.Wpf.SharpDX;
 
         public MainViewModel()
         {
-            EffectsManager = new EffectsManager();
+            EffectsManager = new DefaultEffectsManager();
             Camera = new PerspectiveCamera();
         }
 
