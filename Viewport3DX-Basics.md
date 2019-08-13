@@ -2,7 +2,17 @@ Create a WPF project in Visual Studio.
 
 Install `HelixToolkit.Wpf.SharpDX` through nuget.
 
-Install `SharpDX.Direct3D11` and `SharpDX.Mathematics` if not being installed automatically.
+Install following nuget packages if not being installed automatically.
+```
+HelixToolkit
+SharpDX.Direct3D11
+SharpDX.Mathematics
+SharpDX.D3DCompiler
+SharpDX.Direct2D1
+SharpDX.Direct3D9
+SharpDX.DXGI
+Cyotek.Drawing.BitmapFont
+```
 
 ### Add Viewport3DX to XAML
 
