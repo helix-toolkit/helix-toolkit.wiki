@@ -21,24 +21,39 @@ EffectsManager is used to manage all graphics related resources. Usage please re
 ```
 using HelixToolkit.Wpf.SharpDX;
 
-public class ViewModel
-{
-   public EffectsManager EffectsManager {get;}
+    public class MainViewModel : INotifyPropertyChanged
+    {
+        public EffectsManager EffectsManager { get; }
 
-   public Camera Camera {get;}
+        public Camera Camera { get; }
 
-   public ViewModel()
-   {
-        EffectsManager = new EffectsManager();
-        Camera = new PerspectiveCamera { 
-                Position = new Point3D(3, 3, 5), 
-                LookDirection = new Vector3D(-3, -3, -5), 
-                UpDirection = new Vector3D(0, 1, 0),
-                NearPlaneDistance = 0.1,
-                FarPlaneDistance = 50000
-            };
-   }
-}
+        public MainViewModel()
+        {
+            EffectsManager = new EffectsManager();
+            Camera = new PerspectiveCamera();
+        }
+
+        #region INotifyPropertyChanged
+        public event PropertyChangedEventHandler PropertyChanged;
+
+        protected void OnPropertyChanged([CallerMemberName]string info = "")
+        {
+            PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(info));
+        }
+
+        protected bool Set<T>(ref T backingField, T value, [CallerMemberName]string propertyName = "")
+        {
+            if (object.Equals(backingField, value))
+            {
+                return false;
+            }
+
+            backingField = value;
+            OnPropertyChanged(propertyName);
+            return true;
+        }
+        #endregion
+    }
 ```
 
 #### 4. Binds Viewport3DX to EffectsManager
