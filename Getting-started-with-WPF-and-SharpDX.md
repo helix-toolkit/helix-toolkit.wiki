@@ -26,8 +26,7 @@ EnableSwapChainRendering = true;
 EnableD2DRendering = false;
 ```
 
-## Creating the 3D view
-
+## Creating the 3D Viewport in XAML
 
 
 ## Adding 3D content
