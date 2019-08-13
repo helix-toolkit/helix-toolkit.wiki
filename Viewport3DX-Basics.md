@@ -1,3 +1,5 @@
+Create a WPF project in Visual Studio. Install `HelixToolkit.Wpf.SharpDX` through nuget.
+
 ### Add Viewport3DX to XAML
 
 #### 1. Add `HelixToolkit.Wpf.SharpDX` namespace into XAML.
@@ -50,4 +52,4 @@ Make sure to assign the view model to your view.
     </hx:Viewport3DX>
 </Gird>
 ```
-
+If you run your project, you should see a ViewCube at the bottom right corner of the Viewport.
