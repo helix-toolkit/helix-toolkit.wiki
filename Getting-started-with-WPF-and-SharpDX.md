@@ -1,3 +1,7 @@
+## Tutorial
+
+1. [Creating the 3D Viewport in XAML](Viewport3DX-Basics)
+
 ## Project Solution
 Main solution file: `HelixToolkit.SharpDX.sln`.
 
@@ -25,12 +29,3 @@ To use RenderDoc, following settings must be set on Viewport3DX.
 EnableSwapChainRendering = true;
 EnableD2DRendering = false;
 ```
-
-## Tutorial
-
-1. [Creating the 3D Viewport in XAML](Viewport3DX-Basics)
-
-
-## Adding 3D content
-
-TODO
