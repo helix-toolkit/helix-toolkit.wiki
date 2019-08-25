@@ -9,11 +9,15 @@ To add lights into the viewport, simple add lights into the viewport contents as
 ```
 
 ### Add Geometry and Material
-Currently 4 kinds of geometries are supported: `Mesh`, `Line`, `Point`, and `Billboard`. `BoneSkinned Mesh` provides [bone skinned animation](https://en.wikipedia.org/wiki/Skeletal_animation) support for `Mesh`. 
+Currently 4 kinds of basic geometries are supported: `Mesh`, `Line`, `Point`, and `Billboard`. `BoneSkinned Mesh` provides [bone skinned animation](https://en.wikipedia.org/wiki/Skeletal_animation) support for `Mesh`. 
 
 Different kinds of geometries need to use different GeometryModel for rendering. For example, `Mesh` uses `MeshGeometryModel3D`, `Line` uses `LineGeometryModel3D`, `Point` uses PointGeometryModel3D, etc.
 
-Several materials have been provided for each geometry types. For `Mesh`, material includes `PhongMaterial`, `PBRMatieral`, `DiffuseMaterial`, `ColorStripeMaterial`, `NormalMaterial`, `PositionMaterial`, `VertColorMaterial`. 
+Several materials have been provided for each geometry types. 
+
+For `Mesh`, material includes `PhongMaterial`, `PBRMatieral`, `DiffuseMaterial`, `ColorStripeMaterial`, `NormalMaterial`, `PositionMaterial`, `VertColorMaterial`. 
+
+For `Line` model, material includes `LineMaterial` and `LineArrowMaterial`. `LineGeometryModel3D` uses `LineMaterial` internally and expose the material properties through dependency properties. `LineMaterialGeometryModel3D` accepts `LineMaterial` through its `Material` property. `Point` model is similar to `Line` model.
 
 To render a mesh, both `Mesh` data and a `Material` need to be provided. Following uses `MeshBuilder` to create a simple box mesh, and render it using `MeshGeometryModel3D` with `PhongMaterial`.
 ```
