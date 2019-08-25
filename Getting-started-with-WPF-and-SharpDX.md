@@ -1,6 +1,7 @@
 ## Tutorial
 
 1. [Creating the 3D Viewport in XAML](Viewport3DX-Basics)
+2. [Adding contents into Viewport](Adding-Contents-into-Viewport3DX)
 
 ## Project Solution
 Main solution file: `HelixToolkit.SharpDX.sln`.
