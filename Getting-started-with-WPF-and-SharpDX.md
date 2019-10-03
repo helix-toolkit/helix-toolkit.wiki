@@ -14,8 +14,8 @@ Windows 10. Or Windows 7 with Windows Development Kit 10 (needs d3dcompiler_47.d
 For Windows 7. Depends on your program build with X86/X64/AnyCPU, add C:\Program Files (x86)\Windows Kits\10\Redist\D3D\x64 or C:\Program Files (x86)\Windows Kits\10\Redist\D3D\x86 into the system environment path. Or copy corresponding d3dcompiler_47.dll into your program bin folder.
 
 ### Build:
-Open `HelixToolkit.SharpDX.sln` with Visual Studio 2017 or 2019. 
-Go to `HelixToolkit.Native.ShaderBuilder` properties. Make sure to select one of the installed **Windows SDK** version in your system. Default is using `10.0.10586.0`.
+Open `HelixToolkit.SharpDX.sln` with Visual Studio 2019. 
+Go to `HelixToolkit.Native.ShaderBuilder` properties. Make sure to select one of the installed **Windows SDK** version in your system. Default is using `10.0.17763`.
 
 Build Solution using Visual Studio.
 
