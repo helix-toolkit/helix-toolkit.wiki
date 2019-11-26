@@ -17,6 +17,7 @@ Core version is the back bone implementation of the SharpDX versions. User needs
 * Position
 * Vertex Color
 * ColorStripe Sampling
+* Volume
 
 ### Post Effects
 * Bloom
