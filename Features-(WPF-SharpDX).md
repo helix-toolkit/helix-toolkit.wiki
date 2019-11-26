@@ -28,3 +28,4 @@ Core version is the back bone implementation of the SharpDX versions. User needs
 ![ModelLoader](https://github.com/helix-toolkit/helix-toolkit.github.io/blob/master/public/images/demos/sharpDX/PBRHelmet.PNG)
 ![PostEffects](https://github.com/helix-toolkit/helix-toolkit.github.io/blob/master/public/images/demos/sharpDX/PostEffects.PNG)
 ![BoneSkinning](https://github.com/helix-toolkit/helix-toolkit.github.io/blob/master/public/images/demos/sharpDX/SkeletonAnimation.PNG)
+![VolumeRendering](https://github.com/helix-toolkit/helix-toolkit.github.io/blob/master/public/images/demos/sharpDX/VolumeRendering.png)
