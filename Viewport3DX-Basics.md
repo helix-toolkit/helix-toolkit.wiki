@@ -26,7 +26,7 @@ xmlns:hx="http://helix-toolkit.org/wpf/SharpDX"
 <Grid>
     <hx:Viewport3DX>
     </hx:Viewport3DX>
-</Gird>
+</Grid>
 ```
 
 #### 3. Create a view model with EffectsManager and Camera.
