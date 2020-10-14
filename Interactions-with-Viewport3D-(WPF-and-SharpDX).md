@@ -1,4 +1,5 @@
-There are many kinds of user interactions supported in Viewport3DX, and they can be enabled and disabled with corresponding properties of the control:
+There are many kinds of user interactions supported in **HelixViewport3D** (WPF) and **Viewport3DX** (SharpDX) by default.
+They can be enabled and disabled with corresponding properties of the control:
 
 - Rotate: `IsRotationEnabled`
 - Move: `IsMoveEnabled` 
@@ -7,6 +8,8 @@ There are many kinds of user interactions supported in Viewport3DX, and they can
 - Change field of view: `IsChangeFieldOfViewEnabled`
 
 # Rotate
+- Keyboard `Left` and `Right` to rotate left and right
+- Keyboard `Up` and `Down` to rotate up and down
 - Mouse right key dragging
 
 If `CameraMode` is set to `Inspect`, the operation rotates the camera around its target or `FixedRotationPoint`.
