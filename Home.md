@@ -15,7 +15,7 @@
 - [Physics Based Rendering (PBR) Material](Physics-Based-Rendering)
 - [Billboard Related](Billboard)
 - [Use Element3D or SceneNode under WPF.SharpDX/UWP](Use-Element3D-or-SceneNode-under-WPF.SharpDX-or-UWP)
-- [User Interactions with Viewport3DX](Interactions-with-Viewport3DX)
+- [User Interactions with Viewport3D](Interactions-with-Viewport3D)
 - [Showcases](Showcases-(WPF-SharpDX))
 - [External References](External-References)
 
