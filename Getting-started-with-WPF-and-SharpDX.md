@@ -15,7 +15,6 @@ For Windows 7. Depends on your program build with X86/X64/AnyCPU, add C:\Program
 
 ### Build:
 Open `HelixToolkit.SharpDX.sln` with Visual Studio 2019. 
-Go to `HelixToolkit.Native.ShaderBuilder` properties. Make sure to select one of the installed **Windows SDK** version in your system. Default is using `10.0.17763`.
 
 Build Solution using Visual Studio.
 
