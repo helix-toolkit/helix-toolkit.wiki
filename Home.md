@@ -21,6 +21,7 @@
 
 ### Assimp Importer/Exporter
 - [Basics](Assimp-Basics)
+- [3D Formats Compatibility issue with HelixToolkit](3D-Formats-Compatibility-issue-with-HelixToolkit)
 
 ### Process
 - [How to contribute](How-to-contribute)
