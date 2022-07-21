@@ -18,6 +18,7 @@
 - [Billboard Related](Billboard)
 - [Use Element3D or SceneNode under WPF.SharpDX/UWP](Use-Element3D-or-SceneNode-under-WPF.SharpDX-or-UWP)
 - [User Interactions with Viewport3D](Interactions-with-Viewport3D)
+- [Multi-threading](Multi-threading)
 - [Showcases](Showcases-(WPF-SharpDX))
 - [External References](External-References)
 
