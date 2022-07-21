@@ -13,5 +13,5 @@ One simple example is following:
 ```
 where `groupNode` is an existing node being attached onto a viewport.
 
-`sceneRoot.Attach(EffectsManager);` is being used to initialize all the graphics resources for the new scene in separate thread, so it won't cause any latency issue while being adding back to `groupNode` in UI thread.
+`sceneRoot.Attach(EffectsManager);` is being used to initialize all the graphics resources for the new scene in separate thread, so it won't cause any latency issue while being adding back to `groupNode` in UI thread. This feature is being introduced in v2.22.
 
