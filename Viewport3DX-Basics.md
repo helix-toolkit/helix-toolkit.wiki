@@ -76,6 +76,9 @@ using System.ComponentModel; // INotifyPropertyChanged
 Make sure to assign the view model to your view.
 
 ```
+<Window.DataContext>
+    <local:MainViewModel></local:MainViewModel>
+</Window.DataContext>
 <Grid>
     <hx:Viewport3DX EffectsManager="{Binding EffectsManager}"
                     Camera="{Binding Camera}">
