@@ -34,7 +34,7 @@ EffectsManager is used to manage all graphics related resources. Usage please re
 
 ```
 using HelixToolkit.Wpf.SharpDX;
-using System.ComponentModel; // INotifyPeropertyChanged
+using System.ComponentModel; // INotifyPropertyChanged
 
     public class MainViewModel : INotifyPropertyChanged
     {
