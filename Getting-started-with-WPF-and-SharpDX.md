@@ -13,6 +13,8 @@ Windows 10. Or Windows 7 with Windows Development Kit 10 (needs d3dcompiler_47.d
 
 For Windows 7. Depends on your program build with X86/X64/AnyCPU, add C:\Program Files (x86)\Windows Kits\10\Redist\D3D\x64 or C:\Program Files (x86)\Windows Kits\10\Redist\D3D\x86 into the system environment path. Or copy corresponding d3dcompiler_47.dll into your program bin folder.
 
+For Windows 7, your program may fail to run due to lack of update KB2670838 (https://www.catalog.update.microsoft.com/Search.aspx?q=KB2670838)
+
 ### Build:
 Open `HelixToolkit.SharpDX.sln` with Visual Studio 2019. 
 
