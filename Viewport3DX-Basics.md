@@ -83,6 +83,6 @@ Make sure to assign the view model to your view.
     <hx:Viewport3DX EffectsManager="{Binding EffectsManager}"
                     Camera="{Binding Camera}">
     </hx:Viewport3DX>
-</Gird>
+</Grid>
 ```
 If you run your project, you should see a ViewCube at the bottom right corner of the Viewport.
