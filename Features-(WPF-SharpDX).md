@@ -25,8 +25,8 @@ Core version is the back bone implementation of the SharpDX versions. User needs
 * Mesh Outline
 * Mesh XRay
 
-![Material](https://github.com/helix-toolkit/helix-toolkit.github.io/blob/master/public/images/demos/sharpDX/MaterialDemo.PNG)
-![ModelLoader](https://github.com/helix-toolkit/helix-toolkit.github.io/blob/master/public/images/demos/sharpDX/PBRHelmet.PNG)
-![PostEffects](https://github.com/helix-toolkit/helix-toolkit.github.io/blob/master/public/images/demos/sharpDX/PostEffects.PNG)
-![BoneSkinning](https://github.com/helix-toolkit/helix-toolkit.github.io/blob/master/public/images/demos/sharpDX/SkeletonAnimation.PNG)
-![VolumeRendering](https://github.com/helix-toolkit/helix-toolkit.github.io/blob/master/public/images/demos/sharpDX/VolumeRendering.png)
+![Material](https://github.com/helix-toolkit/helix-toolkit.github.io/blob/master/assets/HelixToolkit/SharpDX/MaterialDemo.PNG)
+![ModelLoader](https://github.com/helix-toolkit/helix-toolkit.github.io/blob/master/assets/HelixToolkit/SharpDX/PBRHelmet.PNG)
+![PostEffects](https://github.com/helix-toolkit/helix-toolkit.github.io/blob/master/assets/HelixToolkit/SharpDX/PostEffects.PNG)
+![BoneSkinning](https://github.com/helix-toolkit/helix-toolkit.github.io/blob/master/assets/HelixToolkit/SharpDX/SkeletonAnimation.PNG)
+![VolumeRendering](https://github.com/helix-toolkit/helix-toolkit.github.io/blob/master/assets/HelixToolkit/SharpDX/VolumeRendering.png)
